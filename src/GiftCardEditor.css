@@ -1,0 +1,178 @@
+.gift-card-container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  margin: 40px auto;
+  box-shadow: 0 8px 24px rgba(238, 29, 34, 0.15);
+  font-family: 'Inter', sans-serif;
+  max-width: 1200px;
+}
+
+/* Flex layout for left & right */
+.gift-card-layout {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left side: canvas */
+.gift-card-left {
+  flex: 1 1 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.gift-card-canvas {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  height: 350px;
+  border: 3px dashed #FEF200;
+  background: #fdfdfd;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: inset 0 0 12px #FEF200AA;
+  transition: box-shadow 0.3s ease;
+}
+.gift-card-canvas:hover {
+  box-shadow: inset 0 0 20px #EE1D22;
+}
+.gift-card-canvas img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(238,29,34,0.25);
+  transition: transform 0.3s ease;
+}
+.gift-card-canvas:hover img {
+  transform: scale(1.05);
+}
+.placeholder {
+  color: #999;
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+/* Right side: form */
+.gift-card-right {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+}
+
+/* Amount options */
+.amount-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: flex-start;
+}
+.amount-options p {
+  min-width: 100px;
+  text-align: center;
+  background: #f8f8f8;
+  padding: 12px 0;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+.amount-options p:hover {
+  border-color: #FEF200;
+  background: #FEF200;
+  color: #111;
+}
+.amount-options .active {
+  background: #FEF200;
+  color: #111;
+  border: 2px solid #EE1D22;
+  box-shadow: 0 0 8px #EE1D22AA;
+}
+
+/* Custom amount input */
+.custom-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.custom-buttons {
+  display: flex;
+  gap: 8px;
+}
+.custom-btn {
+  width: auto;
+  background: #EE1D22;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+.custom-btn:hover {
+  background: #FEF200;
+  color: #111;
+}
+
+/* Inputs & buttons */
+input {
+  border: 2px solid #FEF200;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  outline: none;
+}
+input:focus {
+  border-color: #EE1D22;
+  box-shadow: 0 0 8px #EE1D22AA;
+}
+button.continue-btn {
+  width: 100%;
+  background: #EE1D22;
+  color: #fff;
+  border: none;
+  padding: 14px 0;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.18rem;
+  transition: background 0.3s ease;
+  box-shadow: 0 6px 14px rgba(238, 29, 34, 0.3);
+}
+button.continue-btn:hover {
+  background: #FEF200;
+  color: #111;
+  box-shadow: 0 6px 18px #FEF200AA;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .gift-card-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+  .gift-card-left, .gift-card-right {
+    flex: 1 1 100%;
+  }
+  .gift-card-canvas {
+    height: 300px;
+  }
+}
+@media (max-width: 500px) {
+  .gift-card-canvas {
+    height: 250px;
+  }
+  .amount-options p {
+    min-width: 80px;
+    font-size: 1rem;
+  }
+}
+

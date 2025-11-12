@@ -1,38 +1,242 @@
-.App {
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #fff;
+  color: #111;
+  margin: 0;
+}
+
+.header {
+  background: #EE1D22;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  height: 70px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #FEF200;
+}
+
+.nav{
+  display: flex;
+  flex-direction: row;
+}
+
+.user-section{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.welcome-text{
+  margin-right: 16px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 16px;
+  margin-top: 10px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #FEF200;
+}
+
+.signin-btn, .logout-btn {
+  background: #FEF200;
+  color: #111;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.signin-btn:hover, .logout-btn:hover {
+  background: #EE1D22;
+  color: #fff;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #FEF200;
+  color: #111;
+  padding: 60px 5vw;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.hero-text h1 {
+  font-size: 2.6rem;
+  margin-bottom: 8px;
+}
+
+.footer {
+  background: #EE1D22;
+  color: #FEF200;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer .socials a {
+  color: #FEF200;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer .socials a:hover {
+  color: #fff;
+}
+
+.how-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 48px 32px;
+  box-shadow: 0 2px 12px rgba(238,29,34,0.07);
+  max-width: 900px;
+  margin: 40px auto;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.how-section h2 {
+  color: #EE1D22;
+  font-size: 2.1rem;
+  font-weight: 800;
+  margin-bottom: 32px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.step {
+  background: #FEF200;
+  flex: 1 1 150px;
+  min-width: 150px;
+  max-width: 200px;
+  margin: 12px 8px;
+  border-radius: 12px;
+  padding: 28px 18px;
+  box-shadow: 0 2px 10px rgba(238,29,34,0.08);
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.step > span {
+  background: #EE1D22;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin-bottom: 14px;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(238,29,34,0.11);
 }
 
-.App-link {
-  color: #61dafb;
+.step p {
+  color: #222;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+@media (max-width: 700px) {
+  .steps {
+    flex-direction: column;
+    gap: 12px;
   }
-  to {
-    transform: rotate(360deg);
+  .step {
+    max-width: 100%;
+    min-width: 0;
+    width: 100%;
   }
+}
+
+.testimonials-section {
+  background: #fff;
+  max-width: 900px;
+  margin: 48px auto;
+  padding: 40px 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(238, 29, 34, 0.08);
+  text-align: center;
+}
+
+.testimonials-section h2 {
+  color: #EE1D22;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 36px;
+}
+
+.div-testimonials {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.testimonial {
+  background: #FEF200;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(238, 29, 34, 0.1);
+  max-width: 350px;
+  padding: 28px 24px;
+  color: #111;
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial p {
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+.testimonial span {
+  font-weight: 700;
+  color: #EE1D22;
+  align-self: flex-end;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 720px) {
+  .div-testimonials {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .testimonial {
+    max-width: 100%;
+  }
+}
+
+
+.editor-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
